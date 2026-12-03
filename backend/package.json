@@ -1,0 +1,41 @@
+{
+  "name": "localdukan-backend",
+  "version": "1.0.0",
+  "description": "LocalDukan Hyperlocal Marketplace REST API powered by Node.js, Express, and Firebase Firestore",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "localdukan",
+    "hyperlocal",
+    "marketplace",
+    "express",
+    "firebase",
+    "firestore",
+    "twilio",
+    "whatsapp",
+    "pakistan"
+  ],
+  "author": "Muhammad Naveed <LocalDukan>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-validator": "^7.2.1",
+    "firebase-admin": "^13.1.0",
+    "helmet": "^8.0.0",
+    "morgan": "^1.10.0",
+    "twilio": "^5.4.2",
+    "uuid": "^11.1.0"
+  }
+}
